@@ -1,234 +1,234 @@
 {
-  "updated": "2026-12-14T18:34:53.867319",
-  "inst_date": "115/12/14",
+  "updated": "2026-12-15T18:36:44.476753",
+  "inst_date": "115/12/15",
   "institutional": {
-    "3042": {
-      "foreign": -20280,
-      "trust": 0,
-      "dealer": 843,
-      "total": -19437
-    },
-    "2408": {
-      "foreign": -4008082,
-      "trust": 73000,
-      "dealer": 885922,
-      "total": -3049160
+    "2330": {
+      "foreign": -9501813,
+      "trust": -1144200,
+      "dealer": 1754578,
+      "total": -8891435
     },
     "2345": {
-      "foreign": -1306957,
-      "trust": 579000,
-      "dealer": -37975,
-      "total": -765932
+      "foreign": -484268,
+      "trust": -33000,
+      "dealer": 144257,
+      "total": -373011
     },
     "2367": {
-      "foreign": 1128059,
+      "foreign": 244463,
       "trust": 0,
-      "dealer": -299371,
-      "total": 828688
-    },
-    "3543": {
-      "foreign": -218000,
-      "trust": 0,
-      "dealer": -1000,
-      "total": -219000
+      "dealer": 168686,
+      "total": 413149
     },
     "2484": {
-      "foreign": -109731,
+      "foreign": 293311,
       "trust": 0,
-      "dealer": -4727,
-      "total": -114458
-    },
-    "2409": {
-      "foreign": 8371790,
-      "trust": -41000,
-      "dealer": 117791,
-      "total": 8448581
-    },
-    "2375": {
-      "foreign": 10324,
-      "trust": 0,
-      "dealer": -1149,
-      "total": 9175
-    },
-    "3008": {
-      "foreign": 275851,
-      "trust": -17000,
-      "dealer": 33119,
-      "total": 291970
+      "dealer": 3384,
+      "total": 296695
     },
     "2355": {
-      "foreign": 1410069,
-      "trust": 0,
-      "dealer": -401300,
-      "total": 1008769
-    },
-    "1605": {
-      "foreign": -2067233,
-      "trust": 0,
-      "dealer": -108215,
-      "total": -2175448
-    },
-    "2313": {
-      "foreign": -12215101,
-      "trust": 217000,
-      "dealer": -843869,
-      "total": -12841970
-    },
-    "4958": {
-      "foreign": 8273750,
-      "trust": -3606000,
-      "dealer": 561163,
-      "total": 5228913
-    },
-    "2327": {
-      "foreign": 2465049,
-      "trust": -544000,
-      "dealer": 176337,
-      "total": 2097386
-    },
-    "1609": {
-      "foreign": -163214,
-      "trust": 0,
-      "dealer": -55104,
-      "total": -218318
-    },
-    "8046": {
-      "foreign": 5708417,
-      "trust": -3884000,
-      "dealer": 72394,
-      "total": 1896811
-    },
-    "6830": {
-      "foreign": 133399,
-      "trust": 0,
-      "dealer": -16410,
-      "total": 116989
-    },
-    "2317": {
-      "foreign": 6190866,
-      "trust": -166000,
-      "dealer": 1298092,
-      "total": 7322958
-    },
-    "2344": {
-      "foreign": -3511742,
-      "trust": 171000,
-      "dealer": 1250269,
-      "total": -2090473
+      "foreign": 307356,
+      "trust": -7000,
+      "dealer": -35459,
+      "total": 264897
     },
     "6669": {
-      "foreign": 373774,
-      "trust": 29000,
-      "dealer": -242710,
-      "total": 160064
-    },
-    "2330": {
-      "foreign": 2186035,
-      "trust": -232800,
-      "dealer": 1334540,
-      "total": 3287775
-    },
-    "6770": {
-      "foreign": -3621894,
-      "trust": -26000,
-      "dealer": -1313369,
-      "total": -4961263
-    },
-    "3481": {
-      "foreign": 1304427,
-      "trust": -73000,
-      "dealer": 1280313,
-      "total": 2511740
-    },
-    "2382": {
-      "foreign": 310813,
-      "trust": 1208000,
-      "dealer": 197221,
-      "total": 1716034
-    },
-    "1514": {
-      "foreign": -2750,
-      "trust": -1000,
-      "dealer": 22846,
-      "total": 19096
-    },
-    "2308": {
-      "foreign": -804417,
-      "trust": 187000,
-      "dealer": 165169,
-      "total": -452248
-    },
-    "3711": {
-      "foreign": 2155171,
-      "trust": -1579000,
-      "dealer": 814510,
-      "total": 1390681
-    },
-    "3189": {
-      "foreign": 4046786,
-      "trust": -47000,
-      "dealer": -239299,
-      "total": 3760487
-    },
-    "2383": {
-      "foreign": 461771,
-      "trust": 56000,
-      "dealer": -17235,
-      "total": 500536
+      "foreign": 265240,
+      "trust": 177000,
+      "dealer": 49630,
+      "total": 491870
     },
     "3037": {
-      "foreign": 4320183,
-      "trust": -949000,
-      "dealer": 112064,
-      "total": 3483247
+      "foreign": 1954529,
+      "trust": -1287000,
+      "dealer": -61658,
+      "total": 605871
     },
-    "6285": {
-      "foreign": -456819,
-      "trust": 2371000,
-      "dealer": 283013,
-      "total": 2197194
+    "2317": {
+      "foreign": -952196,
+      "trust": -1287000,
+      "dealer": 789269,
+      "total": -1449927
+    },
+    "3008": {
+      "foreign": 77267,
+      "trust": -32000,
+      "dealer": 35088,
+      "total": 80355
     },
     "2454": {
-      "foreign": 214512,
-      "trust": -594995,
-      "dealer": 375289,
-      "total": -5194
+      "foreign": -5487,
+      "trust": -704975,
+      "dealer": 268982,
+      "total": -441480
+    },
+    "3042": {
+      "foreign": -40746,
+      "trust": 1000,
+      "dealer": 42786,
+      "total": 3040
+    },
+    "2375": {
+      "foreign": 146646,
+      "trust": 0,
+      "dealer": 778,
+      "total": 147424
+    },
+    "1514": {
+      "foreign": 63535,
+      "trust": -2000,
+      "dealer": 498,
+      "total": 62033
+    },
+    "6770": {
+      "foreign": -1402212,
+      "trust": -656000,
+      "dealer": -1153804,
+      "total": -3212016
+    },
+    "2313": {
+      "foreign": -5106104,
+      "trust": 1311000,
+      "dealer": 719310,
+      "total": -3075794
+    },
+    "3711": {
+      "foreign": -1648229,
+      "trust": -273000,
+      "dealer": 129780,
+      "total": -1791449
+    },
+    "2327": {
+      "foreign": 1577563,
+      "trust": 506000,
+      "dealer": 57841,
+      "total": 2141404
+    },
+    "1605": {
+      "foreign": -4026703,
+      "trust": -190000,
+      "dealer": 370508,
+      "total": -3846195
+    },
+    "3189": {
+      "foreign": 8507334,
+      "trust": -2100500,
+      "dealer": 46848,
+      "total": 6453682
     },
     "2485": {
-      "foreign": -27850,
+      "foreign": 237305,
       "trust": 0,
-      "dealer": 90872,
-      "total": 63022
+      "dealer": 46371,
+      "total": 283676
     },
-    "2368": {
-      "foreign": 4570772,
-      "trust": -3878298,
-      "dealer": 24167,
-      "total": 716641
+    "3481": {
+      "foreign": 1810048,
+      "trust": -120000,
+      "dealer": 1262607,
+      "total": 2952655
+    },
+    "2383": {
+      "foreign": 40543,
+      "trust": -102000,
+      "dealer": 23114,
+      "total": -38343
+    },
+    "1609": {
+      "foreign": -99890,
+      "trust": 0,
+      "dealer": -25007,
+      "total": -124897
+    },
+    "3543": {
+      "foreign": 39524,
+      "trust": 0,
+      "dealer": -3621,
+      "total": 35903
     },
     "2337": {
-      "foreign": -4652733,
-      "trust": -13000,
-      "dealer": -465381,
-      "total": -5131114
+      "foreign": -4931904,
+      "trust": 0,
+      "dealer": -113505,
+      "total": -5045409
     },
-    "2449": {
-      "foreign": 477478,
-      "trust": -282000,
-      "dealer": 621395,
-      "total": 816873
+    "8046": {
+      "foreign": 4382471,
+      "trust": -2594000,
+      "dealer": -36590,
+      "total": 1751881
     },
-    "1504": {
-      "foreign": 208764,
-      "trust": -5000,
-      "dealer": -38396,
-      "total": 165368
+    "4958": {
+      "foreign": 6711760,
+      "trust": -4693000,
+      "dealer": 83570,
+      "total": 2102330
+    },
+    "2344": {
+      "foreign": 148123,
+      "trust": -2000,
+      "dealer": 4432352,
+      "total": 4578475
+    },
+    "6285": {
+      "foreign": -594888,
+      "trust": 1964000,
+      "dealer": 470491,
+      "total": 1839603
+    },
+    "2368": {
+      "foreign": 3077519,
+      "trust": -3625000,
+      "dealer": -58765,
+      "total": -606246
+    },
+    "2409": {
+      "foreign": -1740779,
+      "trust": -455000,
+      "dealer": 1135617,
+      "total": -1060162
     },
     "2492": {
-      "foreign": 587968,
-      "trust": -1000,
-      "dealer": -16666,
-      "total": 570302
+      "foreign": 199947,
+      "trust": 1000,
+      "dealer": 289875,
+      "total": 490822
+    },
+    "2382": {
+      "foreign": -531209,
+      "trust": 91000,
+      "dealer": 906257,
+      "total": 466048
+    },
+    "2449": {
+      "foreign": -611054,
+      "trust": -264000,
+      "dealer": 485808,
+      "total": -389246
+    },
+    "2308": {
+      "foreign": 1328779,
+      "trust": -1598950,
+      "dealer": -237034,
+      "total": -507205
+    },
+    "1504": {
+      "foreign": -105223,
+      "trust": -105000,
+      "dealer": 5996,
+      "total": -204227
+    },
+    "2408": {
+      "foreign": 1173931,
+      "trust": -254400,
+      "dealer": 793977,
+      "total": 1713508
+    },
+    "6830": {
+      "foreign": 87935,
+      "trust": 0,
+      "dealer": -5586,
+      "total": 82349
     }
   },
   "margin": {}
